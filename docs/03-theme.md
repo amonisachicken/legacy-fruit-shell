@@ -24,16 +24,22 @@ WhiteSur / WhiteSur-light / WhiteSur-dark（GPL-3.0）。
 
 ## 壁纸
 
-项目自带两张**同一套斜纹纹理**的原创壁纸，由 Blender 中心垂直柔光渲染，带真实光影；纹理本身没有圆形图案：
+项目自带六张**同一套斜纹纹理**的原创壁纸，由 Blender 中心垂直柔光渲染，带真实光影；纹理本身没有圆形图案：
 
 ```text
 /usr/share/backgrounds/legacy-fruit-shell/legacy-day.jpg    # 深海军蓝底 · 日间亮光渲染
 /usr/share/backgrounds/legacy-fruit-shell/legacy-night.jpg  # 深海军蓝
+/usr/share/backgrounds/legacy-fruit-shell/legacy-rose-day.jpg
+/usr/share/backgrounds/legacy-fruit-shell/legacy-rose-night.jpg
+/usr/share/backgrounds/legacy-fruit-shell/legacy-olive-day.jpg
+/usr/share/backgrounds/legacy-fruit-shell/legacy-olive-night.jpg
 ```
+
+默认使用前两张；玫红/橄榄四张是**备用壁纸**，安装时一并附带，但不会被自动启用。可以在「设置 → 桌面」或主题部件的深色壁纸选择器里选用。
 
 - 浅色模式使用 `legacy-day.jpg`（深蓝底、明亮中性光）；
 - 新安装默认启用深色壁纸，并直接使用内置的 `legacy-night.jpg`；不提供单独的“使用默认夜间壁纸”菜单项；
 - 右键时钟旁的主题部件可以关闭「启用深色壁纸」，关闭后深色模式回退到日间亮光版；
 - 如果启用深色壁纸但 `WALLPAPER` 为空或文件不存在，也回退到日间亮光版。
 
-两张图均为项目原创纹理 + Blender 自建场景渲染，许可证 MIT；不包含 Apple 壁纸。
+六张图均为项目原创纹理 + Blender 自建场景渲染，许可证 MIT；不包含 Apple 壁纸。

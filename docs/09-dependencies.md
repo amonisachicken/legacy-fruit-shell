@@ -8,7 +8,8 @@
 │  - XFCE 配置/布局/脚本                      │
 │  - 主题切换面板插件（C，MIT）               │
 │  - Fruit-Light / Fruit-Dark（原创 Plank）   │
-│  - legacy-day.jpg / legacy-night.jpg（原创） │
+│  - legacy-{day,night}.jpg（默认）           │
+│  - legacy-{rose,olive}-{day,night}.jpg（备用）│
 │  - fruit-thunar 图标（WhiteSur 衍生，GPL）  │
 └─────────────────────────────────────────────┘
             │ 安装时获取
