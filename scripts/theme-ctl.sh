@@ -10,9 +10,10 @@ set -euo pipefail
 CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/fruit-shell"
 CONF="$CONFIG_DIR/dark-wallpaper.conf"
 LIGHT="/usr/share/backgrounds/legacy-fruit-shell/legacy-day.jpg"
+DARK="/usr/share/backgrounds/legacy-fruit-shell/legacy-night.jpg"
 
-ENABLED=0
-WALLPAPER=""
+ENABLED=1
+WALLPAPER="$DARK"
 if [ -f "$CONF" ]; then
   . "$CONF"
 fi

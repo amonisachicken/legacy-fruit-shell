@@ -24,19 +24,16 @@ WhiteSur / WhiteSur-light / WhiteSur-dark（GPL-3.0）。
 
 ## 壁纸
 
-项目自带一张原创渐变壁纸：
+项目自带两张**同一套斜纹纹理**的原创壁纸，由 Blender 中心垂直柔光渲染，带真实光影；纹理本身没有圆形图案：
 
 ```text
-/usr/share/backgrounds/legacy-fruit-shell/legacy-day.jpg
+/usr/share/backgrounds/legacy-fruit-shell/legacy-day.jpg    # 暖米灰/暖石色
+/usr/share/backgrounds/legacy-fruit-shell/legacy-night.jpg  # 深海军蓝
 ```
 
-它由 `assets/wallpapers/legacy-day.jpg` 安装，许可证 MIT。
-浅色模式、以及**未启用深色壁纸时的深色模式**都使用它。
+- 浅色模式使用 `legacy-day.jpg`；
+- 深色模式默认使用 `legacy-night.jpg`；
+- 右键时钟旁的主题部件可以关闭「启用深色壁纸」，关闭后深色模式回退到暖米灰；
+- 如果启用深色壁纸但 `WALLPAPER` 为空或文件不存在，也回退到暖米灰。
 
-深色壁纸默认关闭，且不内置任何默认深色壁纸：
-
-- 右键时钟旁的主题部件 →「启用深色壁纸」；
-- 「选择深色壁纸…」从 `~/Pictures` 选择自己的图片；
-- 如果勾选启用但路径为空或文件不存在，仍回退到 `legacy-day.jpg`。
-
-这样发行版可以完全不带 Apple 壁纸。
+两张图均为项目原创纹理 + Blender 自建场景渲染，许可证 MIT；不包含 Apple 壁纸。

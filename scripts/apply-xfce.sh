@@ -12,8 +12,8 @@ WALLPAPER=""
 CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/fruit-shell"
 DARK_WALLPAPER_CONF="$CONFIG_DIR/dark-wallpaper.conf"
 LIGHT_WALLPAPER="/usr/share/backgrounds/legacy-fruit-shell/legacy-day.jpg"
-DARK_WALLPAPER_PATH=""
-DARK_WALLPAPER_ENABLED=0
+DARK_WALLPAPER_PATH="/usr/share/backgrounds/legacy-fruit-shell/legacy-night.jpg"
+DARK_WALLPAPER_ENABLED=1
 if [ -f "$DARK_WALLPAPER_CONF" ]; then
   # 在子 shell 里读取，避免配置里的 WALLPAPER 覆盖命令行 --wallpaper。
   DARK_WALLPAPER_ENABLED="$(. "$DARK_WALLPAPER_CONF"; printf '%s' "${ENABLED:-0}")"
@@ -54,7 +54,7 @@ fi
 # 首次运行写入默认配置：深色壁纸关闭。
 mkdir -p "$CONFIG_DIR"
 if [ ! -f "$DARK_WALLPAPER_CONF" ]; then
-  printf 'ENABLED=0\nWALLPAPER=\n' > "$DARK_WALLPAPER_CONF"
+  printf 'ENABLED=1\nWALLPAPER=%q\n' "$DARK_WALLPAPER_PATH" > "$DARK_WALLPAPER_CONF"
 fi
 
 if [ -z "$WALLPAPER" ]; then

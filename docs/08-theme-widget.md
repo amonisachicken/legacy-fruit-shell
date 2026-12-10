@@ -4,7 +4,7 @@
 
 ![浅色模式下的主题部件](../assets/screenshots/desktop-light.png)
 
-![深色模式 + 未启用深色壁纸时仍用浅色壁纸](../assets/screenshots/theme-widget-dark.png)
+![深色模式：深海军蓝壁纸](../assets/screenshots/theme-widget-dark.png)
 
 ![右键菜单](../assets/screenshots/theme-widget-menu.png)
 
@@ -24,20 +24,20 @@
 
 菜单项：
 
-- **启用深色壁纸**：默认关闭。关闭时，深色模式仍然使用**浅色壁纸**（Legacy Day）；
-  只有显式勾选后，深色模式才使用深色壁纸。
+- **启用深色壁纸**：默认开启，深色模式使用内置的深海军蓝壁纸；
+  取消勾选后，深色模式回退到浅色壁纸（暖米灰）。
 - **选择深色壁纸…**：打开系统文件选择器（zenity），选择任意图片；选择后自动启用。
 - **打开外观设置…**：打开 XFCE 外观设置。
 
-项目**不内置默认深色壁纸**。如果勾选了「启用深色壁纸」但 `WALLPAPER` 为空
-（或文件不存在），深色模式仍回退到浅色壁纸。这样分发时可以完全去掉 non-free 壁纸。
+内置深色壁纸是项目原创的深海军蓝纹理，不涉及 Apple/non-free 素材。
+如果勾选了「启用深色壁纸」但 `WALLPAPER` 为空或文件不存在，仍回退到暖米灰浅色壁纸。
 
 配置保存在：
 
 ```text
 ~/.config/fruit-shell/dark-wallpaper.conf
-ENABLED=0
-WALLPAPER=
+ENABLED=1
+WALLPAPER=/usr/share/backgrounds/legacy-fruit-shell/legacy-night.jpg
 ```
 
 命令行调试：
