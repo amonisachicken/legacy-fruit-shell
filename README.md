@@ -19,7 +19,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh
 2. 克隆仓库到 `~/.local/share/legacy-fruit-shell`；
 3. 用 apt 安装 Plank、fcitx5、XFCE 组件、面板插件编译依赖；
 4. 从上游下载 EasySur-XFCE（MIT）和 WhiteSur 图标（GPL-3.0）；
-5. 安装自带的暖米灰/深海军蓝自由壁纸、Fruit Plank 主题、Thunar 图标、主题切换面板插件；
+5. 安装自带的浅蓝灰/深海军蓝自由壁纸、Fruit Plank 主题、Thunar 图标、主题切换面板插件；
 6. 可选安装 Podium X11 启动台（Apache-2.0，仅 x86_64）；
 7. 应用桌面布局。
 
@@ -47,7 +47,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -
 | 启动台 | Podium X11，`Super+Space`（可选，仅 x86_64） |
 | 窗口 | EasySur-Light / Dark，左侧红黄绿按钮 |
 | 图标 | WhiteSur / WhiteSur-light / WhiteSur-dark（GPL-3.0） |
-| 壁纸 | 暖米灰 `legacy-day.jpg`（浅色）/ 深海军蓝 `legacy-night.jpg`（深色，默认启用；可右键关闭） |
+| 壁纸 | 浅蓝灰 `legacy-day.jpg`（浅色）/ 深海军蓝 `legacy-night.jpg`（深色，默认启用；可右键关闭） |
 | 字体 | Inter、Noto Sans CJK；Cascadia Code 可选 |
 | 输入法 | fcitx5 + 拼音/云拼音；不附带个人用户词库 |
 | 全局菜单 | `xfce4-appmenu-plugin`（GTK 应用） |
@@ -71,7 +71,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -
 ├── XFCE 配置 / 布局 / 脚本
 ├── 面板主题切换插件（C）
 ├── Fruit Plank 主题（原创）
-├── 自由壁纸（Blender 中心垂直光渲染：暖米灰 / 深海军蓝）
+├── 自由壁纸（Blender 中心垂直光渲染：浅蓝灰 / 深海军蓝）
 └── Thunar 图标（WhiteSur 衍生，GPL-3.0）
 
 安装时获取（自由许可）
