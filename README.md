@@ -126,3 +126,11 @@ sudo ./scripts/install-wallpapers.sh
 本项目脚本、配置、原创 Plank 主题、壁纸和面板插件：MIT。
 WhiteSur 图标及 `fruit-thunar` 衍生图标：GPL-3.0。
 上游组件的许可见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。
+
+![Light desktop](assets/screenshots/desktop-light.png)
+
+![Applications menu + AppMenu](assets/screenshots/applications-menu.png)
+
+![Dark mode with the free light wallpaper](assets/screenshots/theme-widget-dark.png)
+
+![Theme widget menu](assets/screenshots/theme-widget-menu.png)
