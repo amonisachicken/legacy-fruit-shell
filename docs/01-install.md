@@ -41,11 +41,11 @@ curl -fsSL .../install.sh | sh -s -- --dry-run
 | 步骤 | 内容 |
 |---|---|
 | 1 | 检查 Debian 系 + XFCE |
-| 2 | `apt` 安装 Plank、fcitx5、XFCE 组件、`libxfce4panel-2.0-dev` 等 |
+| 2 | `apt` 安装 fcitx5、XFCE 组件、`libxfce4panel-2.0-dev` 等 |
 | 3 | 下载 EasySur-XFCE（MIT）和 WhiteSur 图标（GPL-3.0），校验 SHA256 |
 | 4 | 安装项目自带的自由壁纸 `legacy-day.jpg` |
 | 5 | 编译/安装主题切换面板插件（plugin-29） |
-| 6 | 安装 Fruit Plank 主题、Thunar 图标、Dock 项；Podium 可选 |
+| 6 | 安装 Plank Reloaded 官方预编译包、Fruit Plank 主题、Thunar 图标、Dock 项；Podium 可选 |
 | 7 | 复制 fcitx5 配置，设置环境变量 |
 | 8 | 应用 EasySur 浅/深色、WhiteSur 图标、XFCE 面板、Plank、壁纸 |
 
@@ -72,7 +72,7 @@ sudo ./scripts/install-wallpapers.sh
 
 ## 安装后
 
-注销并重新登录一次，让 `/etc/environment`、Plank/Podium 自启动和 GTK 模块完全生效。
+注销并重新登录一次，让 `/etc/environment`、Plank Reloaded/Podium 自启动和 GTK 模块完全生效。
 
 - 顶部面板左侧 Apple 图标：XFCE 原生应用菜单；
 - 时钟右侧月亮/太阳：左键切换浅/深色，右键选择深色壁纸；

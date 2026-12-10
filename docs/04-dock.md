@@ -1,8 +1,10 @@
 # Dock
 
-## Plank
+## Plank Reloaded
 
-- 包：`plank` / `libplank1`（apt）；
+- 包：`plank-reloaded` **官方预编译 `.deb`**，不编译源码，不再维护 Plank 补丁；
+- 版本：0.11.179；Ubuntu/Mint 用 Ubuntu 包，Debian 用 Debian 包；
+- 安装：`scripts/install-plank-reloaded.sh`，下载后校验 SHA256；
 - 主题：项目原创的 `Fruit-Light` / `Fruit-Dark`（MIT）；
 - 位置：底部居中，48 px，关闭悬停放大；
 - 固定项按已安装应用生成：Thunar、Podium（可选）、Firefox、Thunderbird、终端、软件管理器、任务管理器、回收站；
@@ -35,6 +37,22 @@ xfconf-query -c xfwm4 -p /general/show_dock_shadow -s false
 
 首次从 `true` 改过来需要替换一次窗口管理器：`xfwm4 --replace &`。
 
-## 不包含 Plank 补丁
+## 运行指示器：不编译、不打补丁
 
-本项目**不替换系统 Plank**，也没有预编译 `.deb`。因此系统 Plank 自己的运行指示器样式保留；Dock 的其他外观由 Fruit 主题和 GSettings 控制。
+不再给发行版 Plank 打源码补丁，也不需要 `apt-mark hold`。Plank Reloaded 的 Fruit 主题通过配置实现：
+
+```ini
+IndicatorStyle=2
+IndicatorSize=1
+IndicatorColor=64;;64;;64;;255
+
+ActiveItemStyle=3
+ActiveItemColor=0;;0;;0;;0
+```
+
+- `IndicatorStyle=2`：纯色实心圆点，不是径向亮点；
+- `ActiveItemStyle=3` + 全透明 `ActiveItemColor`：关闭运行图标的 active glow；
+- 浅色主题用深灰点，深色主题用浅灰点；
+- 圆点位置使用 Plank Reloaded 的默认底部位置，不再修改源码。
+
+`plank-reloaded` 包与发行版的 `plank` / `libplank1` / `libplank-common` 冲突，安装时会移除旧包；用户配置、dockitem 和主题路径保持 Plank 兼容。

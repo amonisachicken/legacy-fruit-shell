@@ -1,7 +1,7 @@
 # Legacy Fruit Shell
 
 给 2011 年及更早的 MacBook（以及任意 XFCE / Debian 系机器）用的、macOS 风格但**完全自由**的 XFCE 桌面：
-EasySur 窗口主题、WhiteSur 图标、Plank Dock、AppMenu 全局菜单、主题切换部件。
+EasySur 窗口主题、WhiteSur 图标、Plank Reloaded Dock、AppMenu 全局菜单、主题切换部件。
 
 **不含任何 Apple 壁纸、Windows 字体、SF Pro 或没有许可证的第三方主题。**
 
@@ -17,7 +17,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh
 
 1. 检查 Debian 系 + XFCE；
 2. 克隆仓库到 `~/.local/share/legacy-fruit-shell`；
-3. 用 apt 安装 Plank、fcitx5、XFCE 组件、面板插件编译依赖；
+3. 用 apt 安装 fcitx5、XFCE 组件、面板插件编译依赖；Plank Reloaded 从官方 release 下载预编译包；
 4. 从上游下载 EasySur-XFCE（MIT）和 WhiteSur 图标（GPL-3.0）；
 5. 安装自带的深蓝底日间亮光/深海军蓝自由壁纸、Fruit Plank 主题、Thunar 图标、主题切换面板插件；
 6. 可选安装 Podium X11 启动台（Apache-2.0，仅 x86_64）；
@@ -43,7 +43,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -
 |---|---|
 | 顶部面板 | 28 px；Apple 风格的 XFCE 原生 applicationsmenu + 活动窗口全局菜单（AppMenu） |
 | 主题切换 | 时钟右侧月亮/太阳部件：左键切换 EasySur 浅/深色（不重启面板）；右键启用/关闭或选择深色壁纸 |
-| Dock | Plank，Fruit-Light / Fruit-Dark 原创主题，48 px，关闭悬停放大 |
+| Dock | Plank Reloaded，Fruit-Light / Fruit-Dark 原创主题，48 px，关闭悬停放大；不编译二进制 |
 | 启动台 | Podium X11，`Super+Space`（可选，仅 x86_64） |
 | 窗口 | EasySur-Light / Dark，左侧红黄绿按钮 |
 | 图标 | WhiteSur / WhiteSur-light / WhiteSur-dark（GPL-3.0） |
@@ -78,7 +78,7 @@ curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -
 ├── EasySur-XFCE v1.0.0          MIT
 ├── WhiteSur-icon-theme GPL-3.0
 ├── Podium X11 v0.1.0            Apache-2.0（可选）
-└── Plank / XFCE / fcitx5        GPL/LGPL（apt）
+└── Plank Reloaded / XFCE / fcitx5 GPL/LGPL（官方 release / apt）
 ```
 
 ## 目录

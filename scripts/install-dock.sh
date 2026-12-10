@@ -64,6 +64,13 @@ install_podium() {
 
 install_podium
 
+log "确认 Plank Reloaded"
+if [ "$DRY_RUN" -eq 1 ]; then
+  bash "$(dirname "$0")/install-plank-reloaded.sh" --dry-run
+else
+  bash "$(dirname "$0")/install-plank-reloaded.sh"
+fi
+
 log "安装 Fruit Plank 主题"
 for t in Fruit-Light Fruit-Dark; do
   install -Dm644 "$CONFIG/plank/themes/$t/dock.theme" \

@@ -8,7 +8,7 @@ DRY_RUN=0
 [ "$(id -u)" -eq 0 ] || die "请用 sudo 运行：$0"
 
 PKGS=(
-  plank libplank1 libgtk-4-1
+  libgtk-4-1
   fcitx5 fcitx5-chinese-addons fcitx5-config-qt
   fcitx5-frontend-gtk3 fcitx5-frontend-gtk4
   fcitx5-module-lua im-config
