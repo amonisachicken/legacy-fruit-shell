@@ -10,7 +10,7 @@ EasySur 窗口主题、WhiteSur 图标、Plank Dock、AppMenu 全局菜单、主
 在带 XFCE 的 Debian / Ubuntu / Mint 桌面上，以普通用户运行：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/amonisachicken/legacy-fruit-shell/main/install.sh | sh
+curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh
 ```
 
 安装器会：
@@ -29,10 +29,10 @@ curl -fsSL https://raw.githubusercontent.com/amonisachicken/legacy-fruit-shell/m
 
 ```bash
 # 深色主题
-curl -fsSL .../install.sh | sh -s -- --dark
+curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -s -- --dark
 
 # 不要 Dock / 不要输入法 / 再自己应用
-curl -fsSL .../install.sh | sh -s -- --no-dock --no-fcitx --no-apply
+curl -fsSL https://amonisachicken.github.io/legacy-fruit-shell/install.sh | sh -s -- --no-dock --no-fcitx --no-apply
 ```
 
 也支持 `--no-apps --no-themes --no-wallpapers --no-panel-plugin --dry-run`。
