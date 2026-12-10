@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Thunar File Manager
+Name[zh_CN]=文件
+Comment=Thunar file manager
+Exec=thunar %U
+TryExec=thunar
+MimeType=inode/directory;
+Icon=fruit-thunar
+StartupWMClass=Thunar
+Terminal=false
+Categories=Utility;FileManager;

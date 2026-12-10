@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Fruit Shell: XFWM4 参考。实际应用见 scripts/apply-xfce.sh。 -->
+<channel name="xfwm4" version="1.0">
+  <property name="general" type="empty">
+    <property name="theme" type="string" value="EasySur-Light"/>
+    <property name="title_font" type="string" value="Inter Bold 10"/>
+    <property name="button_layout" type="string" value="CHM|"/>
+    <property name="frame_opacity" type="uint" value="100"/>
+    <property name="inactive_opacity" type="uint" value="100"/>
+    <property name="use_compositing" type="bool" value="true"/>
+    <property name="double_click_titlebar" type="uint" value="1"/>
+    <property name="button_spacing" type="uint" value="6"/>
+    <property name="snap_to_border" type="bool" value="true"/>
+    <property name="snap_to_windows" type="bool" value="true"/>
+    <property name="tile_on_move" type="bool" value="true"/>
+    <property name="workspace_count" type="int" value="4"/>
+  </property>
+</channel>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Fruit Shell 面板参考配置。
+  这是“干净用户”可直接使用的版本；正在运行的会话请用 scripts/apply-xfce.sh
+  通过 xfconf-query 应用（xfconfd 不会自动重载手写的 XML）。
+-->
+<channel name="xfce4-panel" version="1.0">
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array">
+    <value type="int" value="1"/>
+    <property name="dark-mode" type="bool" value="false"/>
+    <property name="panel-1" type="empty">
+      <property name="position" type="string" value="p=6;x=0;y=0"/>
+      <property name="length" type="uint" value="100"/>
+      <property name="position-locked" type="bool" value="true"/>
+      <property name="size" type="uint" value="28"/>
+      <property name="icon-size" type="uint" value="18"/>
+      <property name="background-style" type="uint" value="0"/>
+      <property name="background-alpha" type="uint" value="100"/>
+      <property name="enter-opacity" type="uint" value="100"/>
+      <property name="leave-opacity" type="uint" value="100"/>
+      <property name="plugin-ids" type="array">
+        <value type="int" value="27"/>
+        <value type="int" value="1"/>
+        <value type="int" value="21"/>
+        <value type="int" value="22"/>
+        <value type="int" value="23"/>
+        <value type="int" value="24"/>
+        <value type="int" value="25"/>
+        <value type="int" value="29"/>
+        <value type="int" value="26"/>
+      </property>
+    </property>
+  </property>
+  <property name="plugins" type="empty">
+    <property name="plugin-1" type="string" value="appmenu"/>
+    <property name="plugin-27" type="string" value="applicationsmenu">
+      <property name="button-icon" type="string" value="start-here"/>
+      <property name="show-button-title" type="bool" value="false"/>
+      <property name="show-button-icon" type="bool" value="true"/>
+      <property name="show-handle" type="bool" value="false"/>
+      <property name="middle-click" type="uint" value="1"/>
+    </property>
+    <property name="plugin-29" type="string" value="fruit-theme-toggle"/>
+    <property name="plugin-21" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-22" type="string" value="systray">
+      <property name="icon-size" type="int" value="18"/>
+      <property name="show-frame" type="bool" value="false"/>
+    </property>
+    <property name="plugin-23" type="string" value="pulseaudio">
+      <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+      <property name="show-notifications" type="bool" value="false"/>
+      <property name="mixer-command" type="string" value="pavucontrol"/>
+    </property>
+    <property name="plugin-24" type="string" value="power-manager-plugin">
+      <property name="show-panel-label" type="uint" value="0"/>
+    </property>
+    <property name="plugin-25" type="string" value="clock">
+      <property name="mode" type="uint" value="2"/>
+      <property name="digital-layout" type="uint" value="2"/>
+      <property name="digital-format" type="string" value="周%a %m月%d日 %H:%M"/>
+      <property name="digital-date-format" type="string" value="周%a %m月%d日"/>
+      <property name="digital-time-format" type="string" value="%H:%M"/>
+      <property name="digital-font" type="string" value="Inter 10"/>
+      <property name="show-seconds" type="bool" value="false"/>
+      <property name="show-military" type="bool" value="false"/>
+      <property name="tooltip-format" type="string" value="%A %Y-%m-%d"/>
+    </property>
+    <property name="plugin-26" type="string" value="actions">
+      <property name="show-label" type="bool" value="false"/>
+    </property>
+  </property>
+</channel>

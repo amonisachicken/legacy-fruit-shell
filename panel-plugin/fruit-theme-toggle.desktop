@@ -1,0 +1,10 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Fruit 主题切换
+Name[zh_CN]=Fruit 主题切换
+Comment=左键切换深色模式；右键设置深色壁纸
+Comment[zh_CN]=左键切换深色模式；右键设置深色壁纸
+Icon=weather-clear-night
+X-XFCE-Module=fruit-theme-toggle
+X-XFCE-API=2.0
