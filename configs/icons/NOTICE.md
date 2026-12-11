@@ -8,3 +8,6 @@ License: GNU GPL v3.0
 
 `fruit-settings` 由 WhiteSur 的 `preferences/32/org.xfce.settings.manager.svg` 栅格化为
 48/64/128/256 px PNG，用于 Plank 的设置管理器项；同样按 GPL-3.0 分发。
+
+`fruit-settings` 同时以 `org.xfce.settings.manager` 文件名安装到用户 hicolor，
+用于覆盖仍然引用系统 desktop 图标名的运行窗口/旧缓存；内容相同，均按 GPL-3.0。

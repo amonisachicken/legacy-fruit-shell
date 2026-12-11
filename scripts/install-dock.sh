@@ -83,6 +83,9 @@ for size in 48 64 128 256; do
     "$HOME/.local/share/icons/hicolor/${size}x${size}/apps/fruit-thunar.png"
   install -Dm644 "$CONFIG/icons/fruit-settings-$size.png" \
     "$HOME/.local/share/icons/hicolor/${size}x${size}/apps/fruit-settings.png"
+  # 系统 desktop 的 Icon=org.xfce.settings.manager 也覆盖掉，避免运行窗口/旧缓存回退。
+  install -Dm644 "$CONFIG/icons/fruit-settings-$size.png" \
+    "$HOME/.local/share/icons/hicolor/${size}x${size}/apps/org.xfce.settings.manager.png"
 done
 rm -f "$HOME/.local/share/icons/hicolor/scalable/apps/fruit-thunar.svg" 2>/dev/null || true
 gtk-update-icon-cache -f -t "$HOME/.local/share/icons/hicolor" >/dev/null 2>&1 || true
