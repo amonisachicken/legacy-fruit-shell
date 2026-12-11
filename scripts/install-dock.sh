@@ -94,6 +94,16 @@ install -Dm644 "$CONFIG/applications/thunar.desktop" \
 install -Dm644 "$CONFIG/applications/xfce-settings-manager.desktop" \
   "$HOME/.local/share/applications/xfce-settings-manager.desktop"
 
+# WhiteSur's preferences/32/org.xfce.settings.manager.svg is a slider icon while
+# apps/scalable is a gear. Override both theme paths with the gear so the dock,
+# running window, app menu and settings window all use the same icon.
+for theme in WhiteSur WhiteSur-light WhiteSur-dark; do
+  install -Dm644 "$CONFIG/icons/org.xfce.settings.manager.svg" \
+    "$HOME/.local/share/icons/$theme/preferences/32/org.xfce.settings.manager.svg"
+  install -Dm644 "$CONFIG/icons/org.xfce.settings.manager.svg" \
+    "$HOME/.local/share/icons/$theme/apps/scalable/org.xfce.settings.manager.svg"
+done
+
 log "写入回收站启动器"
 cat > "$HOME/.local/share/applications/fruit-trash.desktop" <<'EOF'
 [Desktop Entry]
