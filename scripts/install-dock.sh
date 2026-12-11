@@ -81,11 +81,15 @@ log "写入带 StartupWMClass 的 Thunar 启动器与图标"
 for size in 48 64 128 256; do
   install -Dm644 "$CONFIG/icons/fruit-thunar-$size.png" \
     "$HOME/.local/share/icons/hicolor/${size}x${size}/apps/fruit-thunar.png"
+  install -Dm644 "$CONFIG/icons/fruit-settings-$size.png" \
+    "$HOME/.local/share/icons/hicolor/${size}x${size}/apps/fruit-settings.png"
 done
 rm -f "$HOME/.local/share/icons/hicolor/scalable/apps/fruit-thunar.svg" 2>/dev/null || true
 gtk-update-icon-cache -f -t "$HOME/.local/share/icons/hicolor" >/dev/null 2>&1 || true
 install -Dm644 "$CONFIG/applications/thunar.desktop" \
   "$HOME/.local/share/applications/thunar.desktop"
+install -Dm644 "$CONFIG/applications/xfce-settings-manager.desktop" \
+  "$HOME/.local/share/applications/xfce-settings-manager.desktop"
 
 log "写入回收站启动器"
 cat > "$HOME/.local/share/applications/fruit-trash.desktop" <<'EOF'
@@ -121,6 +125,9 @@ for app in firefox thunderbird xfce4-terminal mintinstall xfce4-taskmanager; do
     add_item "$app" "/usr/share/applications/$app.desktop"
   fi
 done
+# Use a user-level desktop with a WhiteSur-derived icon and StartupWMClass so
+# the pinned and running Settings Manager share one icon.
+add_item xfce-settings-manager "$HOME/.local/share/applications/xfce-settings-manager.desktop"
 add_item trash "$HOME/.local/share/applications/fruit-trash.desktop"
 
 items=""

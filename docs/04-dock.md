@@ -7,8 +7,9 @@
 - 安装：`scripts/install-plank-reloaded.sh`，下载后校验 SHA256；
 - 主题：项目原创的 `Fruit-Light` / `Fruit-Dark`（MIT）；
 - 位置：底部居中，48 px，关闭悬停放大；
-- 固定项按已安装应用生成：Thunar、Podium（可选）、Firefox、Thunderbird、终端、软件管理器、任务管理器、回收站；
-- Thunar 使用带 `StartupWMClass=Thunar` 的用户级 desktop 文件和透明 `fruit-thunar` 图标，避免固定/运行状态不一致。
+- 固定项按已安装应用生成：Thunar、Podium（可选）、Firefox、Thunderbird、终端、设置管理器、软件管理器、任务管理器、回收站；
+- Thunar 使用带 `StartupWMClass=Thunar` 的用户级 desktop 文件和透明 `fruit-thunar` 图标，避免固定/运行状态不一致；
+- 设置管理器使用同样的方法：`xfce-settings-manager.desktop` + `StartupWMClass=Xfce4-settings-manager` + WhiteSur 衍生的 `fruit-settings` 图标，避免 Plank 回退到旧图标。
 
 Fruit 主题是**从零写的原创 Plank 主题**，不基于 `x64Bits/plank-themes`——那个仓库没有许可证，不能随发行版分发。
 

@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Settings Manager
+Name[zh_CN]=设置管理器
+Comment=Manage Xfce settings
+Comment[zh_CN]=管理 Xfce 系统设置
+Exec=xfce4-settings-manager
+TryExec=xfce4-settings-manager
+Icon=fruit-settings
+StartupWMClass=Xfce4-settings-manager
+Terminal=false
+Categories=X-XFCE;Settings;DesktopSettings;
+OnlyShowIn=XFCE;

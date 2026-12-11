@@ -7,7 +7,7 @@
 |---|---|---|---|
 | EasySur-XFCE | MIT | GitHub release | 窗口/GTK 主题 |
 | WhiteSur-icon-theme | GPL-3.0 | GitHub tag `2026-09-10` | 图标主题 |
-| `fruit-thunar` 图标 | GPL-3.0 | 本项目衍生自 WhiteSur | 完整 GPL 文本见 `LICENSES/GPL-3.0.txt` |
+| `fruit-thunar` / `fruit-settings` 图标 | GPL-3.0 | 本项目衍生自 WhiteSur | 完整 GPL 文本见 `LICENSES/GPL-3.0.txt` |
 | Podium X11 | Apache-2.0 | GitHub release（可选） | 仅 x86_64，用户安装 |
 | Plank Reloaded | GPL-3.0 | 官方 GitHub release（0.11.179） | Dock，不编译 |
 | XFCE4 / xfce4-appmenu-plugin | GPL/LGPL | apt | 桌面与全局菜单 |
